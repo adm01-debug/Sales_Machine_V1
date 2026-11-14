@@ -42,3 +42,4 @@ export function assertConfigured(system: ExternalSystem): void {
     throw new Error(`${system.toUpperCase()}_URL not configured. Add it in project secrets.`);
   }
 }
+// health-check
