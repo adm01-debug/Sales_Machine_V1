@@ -30,3 +30,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Estado local privado dos novos adaptadores de automa??o
+/.tools/repo-automation/
+/.tools/graphify/
