@@ -34,7 +34,7 @@ export const listMarketingCampaigns = createServerFn({ method: "GET" })
 
 export const getMarketingCampaign = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
+  .validator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
   .handler(async ({ data, context }) => {
     const { data: campaign, error } = await context.supabase
       .from("marketing_campaigns")
@@ -50,7 +50,10 @@ export const getMarketingCampaign = createServerFn({ method: "POST" })
         .select("*")
         .eq("campaign_id", data.id)
         .order("label"),
-      context.supabase.from("campaign_sends").select("state, variant_id").eq("campaign_id", data.id),
+      context.supabase
+        .from("campaign_sends")
+        .select("state, variant_id")
+        .eq("campaign_id", data.id),
     ]);
 
     const byState: Record<string, number> = {};
@@ -69,12 +72,18 @@ export const getMarketingCampaign = createServerFn({ method: "POST" })
 
 export const saveMarketingCampaign = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) =>
+  .validator((input: unknown) =>
     z
       .object({
         id: z.string().uuid().optional(),
         name: z.string().min(1).max(120),
-        objective: z.enum(["awareness", "engagement", "conversion", "reactivation", "announcement"]),
+        objective: z.enum([
+          "awareness",
+          "engagement",
+          "conversion",
+          "reactivation",
+          "announcement",
+        ]),
         channel: channelEnum,
         audience_id: z.string().uuid().optional(),
         scheduled_at: z.string().optional(),
@@ -171,7 +180,7 @@ export const saveMarketingCampaign = createServerFn({ method: "POST" })
 /** Materializa os envios a partir da audiência e coloca a campanha em execução. */
 export const launchMarketingCampaign = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
+  .validator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
   .handler(async ({ data, context }) => {
     const { data: campaign, error } = await context.supabase
       .from("marketing_campaigns")
@@ -274,9 +283,11 @@ export const launchMarketingCampaign = createServerFn({ method: "POST" })
         state: "queued",
         next_run_at: startAt,
       }));
-      const { error: insErr, count } = await context.supabase
-        .from("campaign_sends")
-        .upsert(chunk, { onConflict: "campaign_id,entity_id", ignoreDuplicates: true, count: "exact" });
+      const { error: insErr, count } = await context.supabase.from("campaign_sends").upsert(chunk, {
+        onConflict: "campaign_id,entity_id",
+        ignoreDuplicates: true,
+        count: "exact",
+      });
       if (insErr) throw new Error(insErr.message);
       created += count ?? chunk.length;
     }
@@ -295,7 +306,7 @@ export const launchMarketingCampaign = createServerFn({ method: "POST" })
 
 export const setCampaignStatus = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) =>
+  .validator((input: unknown) =>
     z
       .object({
         id: z.string().uuid(),
@@ -366,7 +377,7 @@ export const getMarketingOverview = createServerFn({ method: "GET" })
  */
 export const getVariableCoverage = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) =>
+  .validator((input: unknown) =>
     z
       .object({
         audience_id: z.string().uuid(),
@@ -415,8 +426,13 @@ export const getVariableCoverage = createServerFn({ method: "POST" })
 /** Contatos da audiência para o preview com dados reais. */
 export const listAudienceSample = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) =>
-    z.object({ audience_id: z.string().uuid(), limit: z.number().int().min(1).max(25).default(10) }).parse(input),
+  .validator((input: unknown) =>
+    z
+      .object({
+        audience_id: z.string().uuid(),
+        limit: z.number().int().min(1).max(25).default(10),
+      })
+      .parse(input),
   )
   .handler(async ({ data, context }) => {
     const { data: members } = await context.supabase
@@ -445,7 +461,7 @@ export const listAudienceSample = createServerFn({ method: "POST" })
 /** Pré-voo de custo da campanha, cruzado com o guardrail de orçamento do canal. */
 export const getCampaignCostPreflight = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
+  .validator((input: unknown) => z.object({ id: z.string().uuid() }).parse(input))
   .handler(async ({ data, context }) => {
     const { buildCampaignPreflight } = await import("./campaign-cost.server");
     return buildCampaignPreflight(context.supabase as never, data.id);
