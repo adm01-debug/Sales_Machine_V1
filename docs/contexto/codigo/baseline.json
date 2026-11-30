@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "bbb55e3e671bdc20573f3cbba656d5fda26e69bf",
+  "commit": "53fe7dd4b4793f48c50f4bdb5060540bdb73fa58",
   "branch": "main",
-  "data_commit": "2026-11-24T05:52:55-03:00",
+  "data_commit": "2026-11-30T10:29:42-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "53fe7dd",
+    "data": "2026-11-30",
+    "assunto": "docs(agentes): worktree só em ~/projetos/_worktrees e regra de onde fica o código (#40)"
+   },
    {
     "sha": "bbb55e3",
     "data": "2026-11-24",
@@ -126,14 +131,9 @@
     "sha": "51f658f",
     "data": "2026-08-18",
     "assunto": "chore(hermes): adiciona .hermes.md (regras da casa Hermes)"
-   },
-   {
-    "sha": "388dc5f",
-    "data": "2026-08-02",
-    "assunto": "Adicionou suporte a emojis"
    }
   ],
-  "arquivos_mudados_7d": 114,
+  "arquivos_mudados_7d": 2,
   "pastas_mais_mudadas_30d": [
    {
     "pasta": "src/routes/_authenticated",
@@ -180,6 +180,10 @@
     "mudancas": 2
    },
    {
+    "pasta": "AGENTS.md",
+    "mudancas": 2
+   },
+   {
     "pasta": "docs/contexto/regras",
     "mudancas": 2
    },
@@ -190,17 +194,9 @@
    {
     "pasta": "scripts/automation.unit.mjs",
     "mudancas": 2
-   },
-   {
-    "pasta": "scripts/graphify-local.mjs",
-    "mudancas": 2
    }
   ],
   "arquivos_mais_mudados_90d": [
-   {
-    "arquivo": "CLAUDE.md",
-    "mudancas": 3
-   },
    {
     "arquivo": "package.json",
     "mudancas": 3
@@ -218,23 +214,7 @@
     "mudancas": 3
    },
    {
-    "arquivo": "supabase/config.toml",
-    "mudancas": 3
-   },
-   {
     "arquivo": ".github/workflows/contexto.yml",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "00-governanca/01-leis-do-agente.md",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "00-governanca/03-matriz-de-autonomia.md",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "00-governanca/04-changelog-prompts.md",
     "mudancas": 2
    },
    {
@@ -247,10 +227,6 @@
    },
    {
     "arquivo": "scripts/automation.unit.mjs",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "scripts/gerar-dump-arquitetura.py",
     "mudancas": 2
    },
    {
@@ -296,12 +272,36 @@
    {
     "arquivo": "src/lib/deliverability.functions.ts",
     "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/journeys.functions.ts",
+    "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/lead-forms.functions.ts",
+    "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/marketing.functions.ts",
+    "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/ops.functions.ts",
+    "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/preflight-history.functions.ts",
+    "mudancas": 2
+   },
+   {
+    "arquivo": "src/lib/profile360.functions.ts",
+    "mudancas": 2
    }
   ],
   "autores_30d": [
    {
     "autor": "adm01-debug",
-    "commits": 13
+    "commits": 14
    },
    {
     "autor": "Joaquim Ataides",

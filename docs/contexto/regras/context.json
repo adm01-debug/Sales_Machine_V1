@@ -1,9 +1,9 @@
 {
  "meta": {
-  "sha": "bbb55e3e671bdc20573f3cbba656d5fda26e69bf",
+  "sha": "53fe7dd4b4793f48c50f4bdb5060540bdb73fa58",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-11-24 08:53 UTC",
+  "generated_at": "2026-11-30 15:16 UTC",
   "files_total": 401,
   "code_files": 304,
   "code_lines": 53884
@@ -28524,10 +28524,19 @@
   }
  },
  "git": {
-  "sha": "bbb55e3e671bdc20573f3cbba656d5fda26e69bf",
+  "sha": "53fe7dd4b4793f48c50f4bdb5060540bdb73fa58",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "53fe7dd",
+    "date": "2026-11-30",
+    "author": "adm01-debug",
+    "subject": "docs(agentes): worktree só em ~/projetos/_worktrees e regra de onde fica o código (#40)",
+    "files": [
+     "AGENTS.md"
+    ]
+   },
    {
     "sha": "bbb55e3",
     "date": "2026-11-24",
@@ -29107,13 +29116,6 @@
     "files": [
      "src/lib/campaign-diagnostics.ts"
     ]
-   },
-   {
-    "sha": "a674645",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Classificou adiamento como neutro",
-    "files": []
    }
   ],
   "hot_files": [
@@ -29124,6 +29126,10 @@
    [
     "src/lib/campaign-diagnostics.ts",
     4
+   ],
+   [
+    "AGENTS.md",
+    3
    ],
    [
     "src/routes/_authenticated/deliverability.tsx",
@@ -29191,10 +29197,6 @@
    ],
    [
     "scripts/graphify-local.unit.mjs",
-    2
-   ],
-   [
-    "scripts/maintenance/lib.mjs",
     2
    ]
   ]

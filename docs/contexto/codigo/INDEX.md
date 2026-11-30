@@ -1,7 +1,7 @@
 # Contexto do projeto para agentes de IA
 
 GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.
-Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `bbb55e3e671bdc20573f3cbba656d5fda26e69bf` (2026-11-24T05:52:55-03:00).
+Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `53fe7dd4b4793f48c50f4bdb5060540bdb73fa58` (2026-11-30T10:29:42-03:00).
 
 ## Como usar (leia antes de planejar ou executar qualquer tarefa)
 1. **Tela/rota/menu** → `rotas.json` (url/vista/menu → arquivo → hooks → tabelas → edges; `rotas_http_backend` para APIs) e `modulos.json` (módulo inteiro + dependências entre módulos).
@@ -192,27 +192,27 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - possiveis_segredos_no_codigo: 2 — ex.: scripts/ai-context/cenarios.mjs:102, scripts/ci/inventario-banco.unit.mjs:138
 
 ## Grafo de código (graphify)
-- 3077 nós · 6712 arestas · 198 comunidades · grafo do commit `bbb55e3e`
-- comunidades maiores: generate.py (103), snapshot.py (102), test_snapshot.py (92), gerar.mjs (81), routeTree.gen.ts (68), cn (60), react (59), journey-engine.ts (58), lib.mjs (56), dependencies (55), package.json (51), fake-supabase.ts (50)
+- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `53fe7dd4`
+- comunidades maiores: snapshot.py (102), gerar.mjs (81), generate.py (73), routeTree.gen.ts (68), cn (65), lib.mjs (56), dependencies (55), automation.mjs (54), package.json (51), email-preflight.ts (51), sidebar.tsx (49), scripts (47)
 - símbolos mais chamados: cn() (src/lib/utils.ts), q() (scripts/supabase_snapshot/snapshot.py), .collect() (scripts/supabase_snapshot/test_snapshot.py), excluded_sql() (scripts/supabase_snapshot/snapshot.py), fail() (scripts/automation.mjs), fail() (scripts/graphify-local.mjs), .metadata() (scripts/supabase_snapshot/test_snapshot.py), MaintenanceError (scripts/maintenance/lib.mjs), header() (scripts/regras_negocio/generate.py), uniq() (scripts/ai-context/gerar.mjs), readText() (scripts/ai-context/gerar.mjs), fail() (scripts/maintenance/lib.mjs)
 - consulta local: `graphify query "<pergunta>"`, `graphify path "<A>" "<B>"`, `graphify explain "<X>"`
 
 ## Hotspots (arquivos mais alterados, 90 dias)
-- CLAUDE.md (3)
 - package.json (3)
 - src/lib/orchestrator.functions.ts (3)
 - src/routes/_authenticated/deliverability.tsx (3)
 - src/routes/_authenticated/ops.tsx (3)
-- supabase/config.toml (3)
 - .github/workflows/contexto.yml (2)
-- 00-governanca/01-leis-do-agente.md (2)
-- 00-governanca/03-matriz-de-autonomia.md (2)
-- 00-governanca/04-changelog-prompts.md (2)
 - AGENTS.md (2)
 - scripts/automation.mjs (2)
 - scripts/automation.unit.mjs (2)
-- scripts/gerar-dump-arquitetura.py (2)
 - scripts/graphify-local.mjs (2)
+- scripts/graphify-local.unit.mjs (2)
+- scripts/maintenance/lib.mjs (2)
+- scripts/maintenance/maintenance.unit.mjs (2)
+- scripts/maintenance/run.mjs (2)
+- scripts/maintenance/typecheck.mjs (2)
+- src/components/dashboard/campaign-drilldown.tsx (2)
 
 ## Workflows
 - `agents-md-guard.yml` — Guarda das instrucoes de agente (pull_request, push, workflow_dispatch)
@@ -252,7 +252,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - `inventario:banco`: `node scripts/inventario/gerar-banco.mjs`
 
 ## Documentos (raiz e docs/)
-- `AGENTS.md` — AGENTS.md — Sales_Machine_V1 (220 linhas)
+- `AGENTS.md` — AGENTS.md — Sales_Machine_V1 (232 linhas)
 - `CLAUDE.md` (2 linhas)
 - `docs/AUTOMACAO_LOCAL.md` — Automação local — Sales_Machine_V1 (60 linhas)
 - `docs/SCHEMA_REFERENCE.md` — SALES MACHINE — Schema Reference (350 linhas)
@@ -262,6 +262,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 
 
 ## Últimos commits
+- 2026-11-30 `53fe7dd` docs(agentes): worktree só em ~/projetos/_worktrees e regra de onde fica o código (#40)
 - 2026-11-24 `bbb55e3` chore(ci): reduz cron do contexto para 2x/dia (#17)
 - 2026-11-19 `c87ee58` fix: corrige rota do wizard, tipos de error e dual-package do zod nos testes (#24)
 - 2026-11-19 `dd28f3e` fix(ci): corrige 6 erros de tipo que quebravam o typecheck do main (#19)
@@ -276,7 +277,6 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - 2026-11-13 `ec89dca` Merge pull request #6 from adm01-debug/claude/remove-migrate-helper-261113
 - 2026-11-13 `2f1d518` security: remove a edge function migrate-helper
 - 2026-11-12 `9ece056` Merge pull request #4 from adm01-debug/claude/fix-vercel-lockfile-261111
-- 2026-11-11 `d0d574c` fix(seguranca): atualiza TanStack Start para corrigir CVE-2026-102989
 
 ## Arquivos deste diretório
 - `docs/contexto/codigo/rotas.json`
