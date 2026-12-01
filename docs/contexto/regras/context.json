@@ -1,9 +1,9 @@
 {
  "meta": {
-  "sha": "53fe7dd4b4793f48c50f4bdb5060540bdb73fa58",
+  "sha": "a46c962738d5ee0a20f1a73b679799ef1a2a99b9",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-11-30 15:16 UTC",
+  "generated_at": "2026-12-01 15:21 UTC",
   "files_total": 401,
   "code_files": 304,
   "code_lines": 53884
@@ -28524,10 +28524,28 @@
   }
  },
  "git": {
-  "sha": "53fe7dd4b4793f48c50f4bdb5060540bdb73fa58",
+  "sha": "a46c962738d5ee0a20f1a73b679799ef1a2a99b9",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "a46c962",
+    "date": "2026-12-01",
+    "author": "adm01-debug",
+    "subject": "fix(deps): cross-spawn 7.1.2 também no bun.lock (#43)",
+    "files": [
+     "bun.lock"
+    ]
+   },
+   {
+    "sha": "1704e9c",
+    "date": "2026-12-01",
+    "author": "adm01-debug",
+    "subject": "fix(deps): cross-spawn 7.1.2 fecha vulnerabilidade crítica (#42)",
+    "files": [
+     "package-lock.json"
+    ]
+   },
    {
     "sha": "53fe7dd",
     "date": "2026-11-30",
@@ -29098,35 +29116,9 @@
      "src/lib/campaign-diagnostics.ts",
      "src/routeTree.gen.ts"
     ]
-   },
-   {
-    "sha": "84f8e41",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Changes",
-    "files": [
-     "src/routeTree.gen.ts"
-    ]
-   },
-   {
-    "sha": "7989f7a",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Changes",
-    "files": [
-     "src/lib/campaign-diagnostics.ts"
-    ]
    }
   ],
   "hot_files": [
-   [
-    "src/routeTree.gen.ts",
-    4
-   ],
-   [
-    "src/lib/campaign-diagnostics.ts",
-    4
-   ],
    [
     "AGENTS.md",
     3
@@ -29168,6 +29160,18 @@
     3
    ],
    [
+    "src/routeTree.gen.ts",
+    3
+   ],
+   [
+    "src/lib/campaign-diagnostics.ts",
+    3
+   ],
+   [
+    "bun.lock",
+    2
+   ],
+   [
     ".github/workflows/contexto.yml",
     2
    ],
@@ -29193,10 +29197,6 @@
    ],
    [
     "scripts/graphify-local.mjs",
-    2
-   ],
-   [
-    "scripts/graphify-local.unit.mjs",
     2
    ]
   ]
