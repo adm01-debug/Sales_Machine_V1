@@ -8,7 +8,7 @@ Há **dois** destinos, e nenhum passa por workflow do repo (o único workflow vi
 
 | Destino | O que recebe | Evidência |
 |---|---|---|
-| **Vercel** — projeto `sales-machine-v1` (`prj_oOmURRkxqkN45BrjH5VFzKFbAuXn`), team `tipromos-projects` (`team_RYtxTa2SnebW6ylLtaurvM2K`) | integração Git: **push em branch gera preview**, **merge em `main` gera deploy de produção** | produção `READY` no SHA `ae912a3` da `main`; preview do push desta sessão criado automaticamente (`mcp__Vercel__list_deployments`) |
+| **Vercel** — projeto `sales-machine-v1` (`prj_oOmURRkxqkN45BrjH5VFzKFbAuXn`), team `promo-brindes-2027` (`team_MhzzrRgj5WOTw9VgJ1lmV9HD`) | integração Git: **push em branch gera preview**, **merge em `main` gera deploy de produção** | produção `READY` no SHA `ae912a3` da `main`; preview do push desta sessão criado automaticamente (`mcp__Vercel__list_deployments`) |
 | **Lovable** | commits na branch conectada (`main`) sincronizam de volta para o editor | `.lovable/project.json` (template `tanstack_start_ts_current`) |
 
 - Confirme o deploy pelo MCP **`Vercel`** (`list_deployments` filtrando `projectId`), olhando `state`

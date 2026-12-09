@@ -156,7 +156,7 @@ violação de LGPD.
   `UNIPILE_*`/`PHANTOMBUSTER_API_KEY` configurados, são no-op. Não prometa envio social.
 - **Deploy (Vercel + Lovable)** — ler `docs/agentes/deploy-lovable.md` antes de dizer que algo está
   no ar. Não há workflow de deploy, mas **a Vercel está ligada por integração Git**: projeto
-  `sales-machine-v1` no team `tipromos-projects` — push em branch gera preview, merge em `main` gera produção;
+  `sales-machine-v1` no team `promo-brindes-2027` — push em branch gera preview, merge em `main` gera produção;
   confirme pelo MCP `Vercel` (`state: READY`, `target: production`, SHA). Merge em `main` também
   sincroniza com o Lovable. Os jobs de cron, por outro lado, chamam a **URL de preview do Lovable**
   gravada nas migrations.
