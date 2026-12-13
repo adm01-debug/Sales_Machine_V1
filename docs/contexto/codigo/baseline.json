@@ -2,11 +2,26 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "a46c962738d5ee0a20f1a73b679799ef1a2a99b9",
+  "commit": "87c5ff524379fd9dd35efef95993eaadff15b14a",
   "branch": "main",
-  "data_commit": "2026-12-01T08:50:28-03:00",
+  "data_commit": "2026-12-12T15:41:07-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "87c5ff5",
+    "data": "2026-12-12",
+    "assunto": "docs: instruções dos agentes apontam para a equipe Vercel promo-brindes-2027 (#45)"
+   },
+   {
+    "sha": "4585182",
+    "data": "2026-12-12",
+    "assunto": "chore(deps-dev): bump launch-editor from 2.14.1 to 2.14.2 (#22)"
+   },
+   {
+    "sha": "16c0c86",
+    "data": "2026-12-12",
+    "assunto": "chore(deps): bump seroval from 1.5.6 to 1.8.2 (#21)"
+   },
    {
     "sha": "a46c962",
     "data": "2026-12-01",
@@ -116,21 +131,6 @@
     "sha": "f2f9939",
     "data": "2026-08-30",
     "assunto": "docs(negocio+arquitetura): 01-contexto-negocio/ (visao, 32 RFs reais, RNFs, glossario LUX/SINGU/FATORX/FUXICO, personas "
-   },
-   {
-    "sha": "59425bf",
-    "data": "2026-08-30",
-    "assunto": "docs(governanca): 00-governanca/ — 12 leis do agente, definition of done (adaptado a baseline vermelha), matriz de auton"
-   },
-   {
-    "sha": "7372541",
-    "data": "2026-08-30",
-    "assunto": "docs(contexto): memoria operacional PromptOps — CLAUDE.md (formato 3.2, stack real, env vars reais), AGENTS.md (ponte Pr"
-   },
-   {
-    "sha": "5609fa4",
-    "data": "2026-08-30",
-    "assunto": "docs(contexto): decodifica CLAUDE.md e SCHEMA_REFERENCE.md de base64 para markdown"
    }
   ],
   "arquivos_mudados_7d": 3,
@@ -164,7 +164,11 @@
     "mudancas": 3
    },
    {
-    "pasta": "package.json",
+    "pasta": "AGENTS.md",
+    "mudancas": 3
+   },
+   {
+    "pasta": "package-lock.json",
     "mudancas": 3
    },
    {
@@ -180,11 +184,7 @@
     "mudancas": 2
    },
    {
-    "pasta": "AGENTS.md",
-    "mudancas": 2
-   },
-   {
-    "pasta": "bun.lock",
+    "pasta": "docs/agentes/deploy-lovable.md",
     "mudancas": 2
    },
    {
@@ -192,11 +192,19 @@
     "mudancas": 2
    },
    {
-    "pasta": "scripts/automation.mjs",
+    "pasta": "package.json",
     "mudancas": 2
    }
   ],
   "arquivos_mais_mudados_90d": [
+   {
+    "arquivo": "AGENTS.md",
+    "mudancas": 3
+   },
+   {
+    "arquivo": "package-lock.json",
+    "mudancas": 3
+   },
    {
     "arquivo": "package.json",
     "mudancas": 3
@@ -218,11 +226,11 @@
     "mudancas": 2
    },
    {
-    "arquivo": "AGENTS.md",
+    "arquivo": "bun.lock",
     "mudancas": 2
    },
    {
-    "arquivo": "bun.lock",
+    "arquivo": "docs/agentes/deploy-lovable.md",
     "mudancas": 2
    },
    {
@@ -288,14 +296,6 @@
    {
     "arquivo": "src/lib/marketing.functions.ts",
     "mudancas": 2
-   },
-   {
-    "arquivo": "src/lib/ops.functions.ts",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "src/lib/preflight-history.functions.ts",
-    "mudancas": 2
    }
   ],
   "autores_30d": [
@@ -304,8 +304,12 @@
     "commits": 16
    },
    {
+    "autor": "dependabot[bot]",
+    "commits": 2
+   },
+   {
     "autor": "Joaquim Ataides",
-    "commits": 3
+    "commits": 1
    }
   ]
  },

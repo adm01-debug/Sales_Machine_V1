@@ -1,9 +1,9 @@
 {
  "meta": {
-  "sha": "a46c962738d5ee0a20f1a73b679799ef1a2a99b9",
+  "sha": "87c5ff524379fd9dd35efef95993eaadff15b14a",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-01 15:21 UTC",
+  "generated_at": "2026-12-13 17:29 UTC",
   "files_total": 401,
   "code_files": 304,
   "code_lines": 53884
@@ -28524,10 +28524,38 @@
   }
  },
  "git": {
-  "sha": "a46c962738d5ee0a20f1a73b679799ef1a2a99b9",
+  "sha": "87c5ff524379fd9dd35efef95993eaadff15b14a",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "87c5ff5",
+    "date": "2026-12-12",
+    "author": "adm01-debug",
+    "subject": "docs: instruções dos agentes apontam para a equipe Vercel promo-brindes-2027 (#45)",
+    "files": [
+     "AGENTS.md",
+     "docs/agentes/deploy-lovable.md"
+    ]
+   },
+   {
+    "sha": "4585182",
+    "date": "2026-12-12",
+    "author": "dependabot[bot]",
+    "subject": "chore(deps-dev): bump launch-editor from 2.14.1 to 2.14.2 (#22)",
+    "files": [
+     "package-lock.json"
+    ]
+   },
+   {
+    "sha": "16c0c86",
+    "date": "2026-12-12",
+    "author": "dependabot[bot]",
+    "subject": "chore(deps): bump seroval from 1.5.6 to 1.8.2 (#21)",
+    "files": [
+     "package-lock.json"
+    ]
+   },
    {
     "sha": "a46c962",
     "date": "2026-12-01",
@@ -29090,37 +29118,15 @@
     "files": [
      ".hermes.md"
     ]
-   },
-   {
-    "sha": "388dc5f",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Adicionou suporte a emojis",
-    "files": []
-   },
-   {
-    "sha": "1fcf792",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Changes",
-    "files": [
-     "src/lib/campaign-diagnostics.ts"
-    ]
-   },
-   {
-    "sha": "7235600",
-    "date": "2026-08-02",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Changes",
-    "files": [
-     "src/lib/campaign-diagnostics.ts",
-     "src/routeTree.gen.ts"
-    ]
    }
   ],
   "hot_files": [
    [
     "AGENTS.md",
+    4
+   ],
+   [
+    "package-lock.json",
     3
    ],
    [
@@ -29160,12 +29166,8 @@
     3
    ],
    [
-    "src/routeTree.gen.ts",
-    3
-   ],
-   [
-    "src/lib/campaign-diagnostics.ts",
-    3
+    "docs/agentes/deploy-lovable.md",
+    2
    ],
    [
     "bun.lock",
