@@ -34,8 +34,11 @@ dist-ssr
 # Python bytecode cache
 __pycache__/
 
-# grafo de código (graphify), gerado sob demanda
-graphify-out/
+# Graphify: só o relatório legível e o manifest vão para o Git (padrão do ecossistema).
+# graph.json/graph.html são regeneráveis: graphify update .
+graphify-out/*
+!graphify-out/GRAPH_REPORT.md
+!graphify-out/manifest.json
 
 # gerado pelo contexto.yml na branch contexto (nunca em main); manual/ e texto humano e fica em main
 docs/contexto/*
