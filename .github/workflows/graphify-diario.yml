@@ -4,6 +4,10 @@
 #   falha: o job fica vermelho e o grafo guardado na main nao e atualizado
 #   avisa: PR automation/graphify com o grafo novo (auto-merge quando a CI passar)
 #
+# PR aberto com git + gh (sem actions de terceiros, cabe em qualquer allowlist de actions).
+# PR aberto com GITHUB_TOKEN nasce com os checks do Actions em action_required (politica
+# anti-loop); o passo "Destravar os checks" os aprova com actions:write.
+#
 # O grafo do Graphify fica versionado na main para que o `git pull` traga o mapa do codigo
 # para os agentes. Sem isto ele envelhece a cada merge. Uma vez por dia a maquina refaz o grafo
 # e entrega por PR, no mesmo padrao do retrato do quality gate. Se nenhum arquivo de codigo
@@ -39,7 +43,7 @@ jobs:
       GRAPHIFY_VERSION: '0.9.97'
     steps:
       - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
           fetch-depth: 1
@@ -82,71 +86,65 @@ jobs:
           fi
 
       - name: Abrir ou atualizar PR do grafo
-        id: pull-request
+        id: pr
         if: steps.mudou.outputs.mudou == 'true'
-        uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         env:
+          GH_TOKEN: ${{ github.token }}
           HUSKY: '0'
-        with:
-          token: ${{ github.token }}
-          base: main
-          branch: automation/graphify
-          delete-branch: true
-          commit-message: 'chore: atualiza o grafo do Graphify [auto]'
-          title: 'chore: atualiza o grafo do Graphify (diario)'
-          body: |
-            Grafo do Graphify refeito automaticamente por `.github/workflows/graphify.yml`
-            (`graphify update .`, so AST, graphifyy ${{ env.GRAPHIFY_VERSION }}).
-
-            - main de origem: `${{ github.sha }}`
-            - run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-
-            So muda `graphify-out/GRAPH_REPORT.md` e `graphify-out/manifest.json`.
-          add-paths: |
-            graphify-out/GRAPH_REPORT.md
-            graphify-out/manifest.json
+          BRANCH_PR: automation/graphify
+          ORIGEM: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          # Branch de uso exclusivo deste workflow: recriada a partir da main a cada run e enviada
+          # com --force, entao o PR aberto e atualizado no lugar em vez de ganhar um concorrente.
+          git checkout -B "$BRANCH_PR"
+          git add -f graphify-out/GRAPH_REPORT.md graphify-out/manifest.json
+          git commit --quiet -m 'chore: atualiza o grafo do Graphify [auto]'
+          git push --quiet --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$BRANCH_PR"
+          numero="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH_PR" --state open --json number --jq '.[0].number // empty')"
+          if [ -z "$numero" ]; then
+            # shellcheck disable=SC2016 # crases do Markdown, nao expansao
+            corpo="$(printf 'Grafo do Graphify refeito automaticamente por `.github/workflows/graphify-diario.yml` (`graphify update .`, so AST, graphifyy %s).\n\nSo muda `graphify-out/GRAPH_REPORT.md` e `graphify-out/manifest.json`.\n\n- main de origem: `%s`\n- run: %s\n' "$GRAPHIFY_VERSION" "$ORIGEM" "$RUN_URL")"
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH_PR" \
+              --title 'chore: atualiza o grafo do Graphify (diario)' --body "$corpo"
+            numero="$(gh pr list --repo "$GITHUB_REPOSITORY" --head "$BRANCH_PR" --state open --json number --jq '.[0].number // empty')"
+          fi
+          echo "numero=$numero" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          echo "PR #$numero @ $(git rev-parse --short HEAD)"
 
       - name: Destravar os checks do PR do grafo
-        if: steps.pull-request.outputs.pull-request-number != ''
-        continue-on-error: true
-        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
-        env:
-          PR_HEAD_SHA: ${{ steps.pull-request.outputs.pull-request-head-sha }}
-        with:
-          script: |
-            const headSha = process.env.PR_HEAD_SHA;
-            if (!headSha) {
-              core.warning('create-pull-request nao devolveu o head sha; nada a destravar.');
-              return;
-            }
-            const owner = context.repo.owner;
-            const repo = context.repo.repo;
-            let pendentes = [];
-            for (let tentativa = 1; tentativa <= 6; tentativa += 1) {
-              const { data } = await github.rest.actions.listWorkflowRunsForRepo({
-                owner,
-                repo,
-                head_sha: headSha,
-                head_branch: 'automation/graphify',
-                status: 'action_required',
-                per_page: 20,
-              });
-              pendentes = data.workflow_runs || [];
-              if (pendentes.length > 0) break;
-              await new Promise((resolve) => setTimeout(resolve, 10000));
-            }
-            for (const run of pendentes) {
-              try {
-                await github.rest.actions.approveWorkflowRun({ owner, repo, run_id: run.id });
-              } catch (error) {
-                core.warning(`nao liberou ${run.name} (${error.status})`);
-              }
-            }
-
-      - name: Habilitar auto-merge no PR do grafo
-        if: steps.pull-request.outputs.pull-request-number != ''
+        if: steps.pr.outputs.sha != ''
+        # contrato: melhor esforco - sem a liberacao os checks esperam aprovacao manual na aba Actions e o PR fica aberto
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
-          PR_NUMBER: ${{ steps.pull-request.outputs.pull-request-number }}
+          PR_SHA: ${{ steps.pr.outputs.sha }}
+        run: |
+          ids=""
+          for tentativa in 1 2 3 4 5 6; do
+            ids="$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?head_sha=$PR_SHA&status=action_required&per_page=20" --jq '.workflow_runs[].id')"
+            if [ -n "$ids" ]; then break; fi
+            echo "tentativa $tentativa: nenhum run em action_required ainda"
+            sleep 10
+          done
+          liberados=0
+          for id in $ids; do
+            if gh api -X POST "repos/$GITHUB_REPOSITORY/actions/runs/$id/approve" >/dev/null; then
+              liberados=$((liberados + 1))
+            else
+              echo "::warning::nao foi possivel liberar o run $id - aprovar na aba Actions"
+            fi
+          done
+          echo "### Checks do PR do grafo: $liberados liberado(s) (head $PR_SHA)" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Habilitar auto-merge no PR do grafo
+        if: steps.pr.outputs.numero != ''
+        # contrato: melhor esforco - sem auto-merge o PR fica aberto esperando merge manual
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.numero }}
         run: gh pr merge --auto --squash "$PR_NUMBER" --repo "$GITHUB_REPOSITORY"
