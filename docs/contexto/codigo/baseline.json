@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "87c5ff524379fd9dd35efef95993eaadff15b14a",
+  "commit": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
   "branch": "main",
-  "data_commit": "2026-12-12T15:41:07-03:00",
+  "data_commit": "2026-12-21T17:27:46-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "cc890f7",
+    "data": "2026-12-21",
+    "assunto": "chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)"
+   },
    {
     "sha": "87c5ff5",
     "data": "2026-12-12",
@@ -126,74 +131,41 @@
     "sha": "34453a0",
     "data": "2026-08-30",
     "assunto": "docs(contexto): corrige enums no dicionario de dados — sm_channel ganhou rcs/mms e sm_source ganhou fuxico via ALTER TYP"
-   },
-   {
-    "sha": "f2f9939",
-    "data": "2026-08-30",
-    "assunto": "docs(negocio+arquitetura): 01-contexto-negocio/ (visao, 32 RFs reais, RNFs, glossario LUX/SINGU/FATORX/FUXICO, personas "
    }
   ],
   "arquivos_mudados_7d": 3,
   "pastas_mais_mudadas_30d": [
    {
-    "pasta": "src/routes/_authenticated",
-    "mudancas": 26
-   },
-   {
-    "pasta": "src/routes/api",
-    "mudancas": 22
-   },
-   {
-    "pasta": "src/components/ops",
-    "mudancas": 7
-   },
-   {
-    "pasta": "src/integrations/external",
-    "mudancas": 5
-   },
-   {
-    "pasta": "src/integrations/supabase",
-    "mudancas": 5
-   },
-   {
-    "pasta": "src/components/dashboard",
-    "mudancas": 4
-   },
-   {
-    "pasta": ".gitignore",
-    "mudancas": 3
-   },
-   {
-    "pasta": "AGENTS.md",
-    "mudancas": 3
-   },
-   {
     "pasta": "package-lock.json",
     "mudancas": 3
    },
    {
-    "pasta": "src/lib/orchestrator.functions.ts",
-    "mudancas": 3
-   },
-   {
-    "pasta": ".agents/skills/sales-machine-v1",
+    "pasta": "AGENTS.md",
     "mudancas": 2
    },
    {
     "pasta": ".github/workflows/contexto.yml",
-    "mudancas": 2
+    "mudancas": 1
+   },
+   {
+    "pasta": ".gitignore",
+    "mudancas": 1
+   },
+   {
+    "pasta": "bun.lock",
+    "mudancas": 1
    },
    {
     "pasta": "docs/agentes/deploy-lovable.md",
-    "mudancas": 2
+    "mudancas": 1
    },
    {
-    "pasta": "docs/contexto/regras",
-    "mudancas": 2
+    "pasta": "graphify-out/GRAPH_REPORT.md",
+    "mudancas": 1
    },
    {
-    "pasta": "package.json",
-    "mudancas": 2
+    "pasta": "graphify-out/manifest.json",
+    "mudancas": 1
    }
   ],
   "arquivos_mais_mudados_90d": [
@@ -301,15 +273,11 @@
   "autores_30d": [
    {
     "autor": "adm01-debug",
-    "commits": 16
+    "commits": 6
    },
    {
     "autor": "dependabot[bot]",
     "commits": 2
-   },
-   {
-    "autor": "Joaquim Ataides",
-    "commits": 1
    }
   ]
  },

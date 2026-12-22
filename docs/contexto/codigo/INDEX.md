@@ -1,7 +1,7 @@
 # Contexto do projeto para agentes de IA
 
 GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.
-Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `87c5ff524379fd9dd35efef95993eaadff15b14a` (2026-12-12T15:41:07-03:00).
+Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4` (2026-12-21T17:27:46-03:00).
 
 ## Como usar (leia antes de planejar ou executar qualquer tarefa)
 1. **Tela/rota/menu** → `rotas.json` (url/vista/menu → arquivo → hooks → tabelas → edges; `rotas_http_backend` para APIs) e `modulos.json` (módulo inteiro + dependências entre módulos).
@@ -192,7 +192,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - possiveis_segredos_no_codigo: 2 — ex.: scripts/ai-context/cenarios.mjs:102, scripts/ci/inventario-banco.unit.mjs:138
 
 ## Grafo de código (graphify)
-- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `87c5ff52`
+- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `cc890f70`
 - comunidades maiores: snapshot.py (102), gerar.mjs (81), generate.py (73), routeTree.gen.ts (68), cn (65), lib.mjs (56), dependencies (55), automation.mjs (54), package.json (51), email-preflight.ts (51), sidebar.tsx (49), scripts (47)
 - símbolos mais chamados: cn() (src/lib/utils.ts), q() (scripts/supabase_snapshot/snapshot.py), .collect() (scripts/supabase_snapshot/test_snapshot.py), excluded_sql() (scripts/supabase_snapshot/snapshot.py), fail() (scripts/automation.mjs), fail() (scripts/graphify-local.mjs), .metadata() (scripts/supabase_snapshot/test_snapshot.py), MaintenanceError (scripts/maintenance/lib.mjs), header() (scripts/regras_negocio/generate.py), uniq() (scripts/ai-context/gerar.mjs), readText() (scripts/ai-context/gerar.mjs), fail() (scripts/maintenance/lib.mjs)
 - consulta local: `graphify query "<pergunta>"`, `graphify path "<A>" "<B>"`, `graphify explain "<X>"`
@@ -262,6 +262,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 
 
 ## Últimos commits
+- 2026-12-21 `cc890f7` chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)
 - 2026-12-12 `87c5ff5` docs: instruções dos agentes apontam para a equipe Vercel promo-brindes-2027 (#45)
 - 2026-12-12 `4585182` chore(deps-dev): bump launch-editor from 2.14.1 to 2.14.2 (#22)
 - 2026-12-12 `16c0c86` chore(deps): bump seroval from 1.5.6 to 1.8.2 (#21)
@@ -276,7 +277,6 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - 2026-11-19 `f1377a4` fix(automacao): recupera motor de automacao local do Sales (PR #3 foi fechada sem merge) (#15)
 - 2026-11-19 `978b0c3` Porta os scripts autônomos de contexto do Zapp Web V2 (3 produtores + índice + inventário do estado real) (#2)
 - 2026-11-19 `bdc6bab` Replica o padrão de instruções de agente do Zapp Web V2 (AGENTS.md como fonte única + docs/agentes + skills + guard) (#1
-- 2026-11-19 `32b0b1a` infra(ci): pipeline de qualidade (bun), dependency review e dependabot agrupado (#8)
 
 ## Arquivos deste diretório
 - `docs/contexto/codigo/rotas.json`

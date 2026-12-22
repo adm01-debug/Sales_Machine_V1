@@ -1,10 +1,10 @@
 {
  "meta": {
-  "sha": "87c5ff524379fd9dd35efef95993eaadff15b14a",
+  "sha": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-13 17:29 UTC",
-  "files_total": 401,
+  "generated_at": "2026-12-22 03:35 UTC",
+  "files_total": 403,
   "code_files": 304,
   "code_lines": 53884
  },
@@ -28524,10 +28524,21 @@
   }
  },
  "git": {
-  "sha": "87c5ff524379fd9dd35efef95993eaadff15b14a",
+  "sha": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "cc890f7",
+    "date": "2026-12-21",
+    "author": "adm01-debug",
+    "subject": "chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)",
+    "files": [
+     ".gitignore",
+     "graphify-out/GRAPH_REPORT.md",
+     "graphify-out/manifest.json"
+    ]
+   },
    {
     "sha": "87c5ff5",
     "date": "2026-12-12",
@@ -29109,18 +29120,13 @@
      "supabase/config.toml",
      "supabase/functions/migrate-helper/index.ts"
     ]
-   },
-   {
-    "sha": "51f658f",
-    "date": "2026-08-18",
-    "author": "adm01-debug",
-    "subject": "chore(hermes): adiciona .hermes.md (regras da casa Hermes)",
-    "files": [
-     ".hermes.md"
-    ]
    }
   ],
   "hot_files": [
+   [
+    ".gitignore",
+    4
+   ],
    [
     "AGENTS.md",
     4
@@ -29135,10 +29141,6 @@
    ],
    [
     "src/routes/_authenticated/ops.tsx",
-    3
-   ],
-   [
-    ".gitignore",
     3
    ],
    [

@@ -1,4 +1,4 @@
-# Graph Report - Sales_Machine_V1  (2026-12-13)
+# Graph Report - Sales_Machine_V1  (2026-12-22)
 
 ## Corpus Check
 - 384 files · ~280,735 words
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `87c5ff52`
+- Built from commit: `cc890f70`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
