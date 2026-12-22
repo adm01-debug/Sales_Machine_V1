@@ -53,13 +53,13 @@
   }
  },
  "commits": {
-  "convencao": "livre",
+  "convencao": "conventional commits (observado)",
   "exemplos": [
+   "infra: regera o grafo do Graphify todo dia e entrega por PR (#51)",
    "chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)",
    "docs: instruções dos agentes apontam para a equipe Vercel promo-brindes-2027 (#45)",
    "chore(deps-dev): bump launch-editor from 2.14.1 to 2.14.2 (#22)",
-   "chore(deps): bump seroval from 1.5.6 to 1.8.2 (#21)",
-   "fix(deps): cross-spawn 7.1.2 também no bun.lock (#43)"
+   "chore(deps): bump seroval from 1.5.6 to 1.8.2 (#21)"
   ]
  },
  "pr_template": null,

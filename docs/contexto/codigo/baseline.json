@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
+  "commit": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
   "branch": "main",
-  "data_commit": "2026-12-21T17:27:46-03:00",
+  "data_commit": "2026-12-22T06:40:40-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "d9e2491",
+    "data": "2026-12-22",
+    "assunto": "infra: regera o grafo do Graphify todo dia e entrega por PR (#51)"
+   },
    {
     "sha": "cc890f7",
     "data": "2026-12-21",
@@ -126,14 +131,9 @@
     "sha": "ae912a3",
     "data": "2026-08-30",
     "assunto": "docs(contexto): atualiza ref de commit no decisoes-recentes e regera dump pós-rebase"
-   },
-   {
-    "sha": "34453a0",
-    "data": "2026-08-30",
-    "assunto": "docs(contexto): corrige enums no dicionario de dados — sm_channel ganhou rcs/mms e sm_source ganhou fuxico via ALTER TYP"
    }
   ],
-  "arquivos_mudados_7d": 3,
+  "arquivos_mudados_7d": 4,
   "pastas_mais_mudadas_30d": [
    {
     "pasta": "package-lock.json",
@@ -145,6 +145,10 @@
    },
    {
     "pasta": ".github/workflows/contexto.yml",
+    "mudancas": 1
+   },
+   {
+    "pasta": ".github/workflows/graphify-diario.yml",
     "mudancas": 1
    },
    {
@@ -273,7 +277,7 @@
   "autores_30d": [
    {
     "autor": "adm01-debug",
-    "commits": 6
+    "commits": 7
    },
    {
     "autor": "dependabot[bot]",
@@ -282,7 +286,7 @@
   ]
  },
  "contagens": {
-  "arquivos_total": 390,
+  "arquivos_total": 391,
   "arquivos_codigo": 258,
   "linhas_codigo": 52026,
   "rotas": 40,
@@ -297,7 +301,7 @@
   "migrations": 45,
   "cron_jobs": 4,
   "testes": 48,
-  "workflows": 6,
+  "workflows": 7,
   "scripts": 18,
   "docs_md": 40
  },

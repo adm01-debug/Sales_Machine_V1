@@ -8,7 +8,7 @@
    "Markdown (40)",
    "JSON (29)",
    "JavaScript (25)",
-   "YAML (7)",
+   "YAML (8)",
    "Python (6)",
    "Shell (3)"
   ],
@@ -265,6 +265,30 @@
    "actions": [
     "actions/checkout",
     "actions/dependency-review-action"
+   ]
+  },
+  {
+   "arquivo": ".github/workflows/graphify-diario.yml",
+   "nome": "Grafo do Graphify (diario)",
+   "gatilhos": [
+    "schedule",
+    "workflow_dispatch"
+   ],
+   "crons": [
+    "17 6 * * *"
+   ],
+   "branches": [],
+   "jobs": [
+    "regerar"
+   ],
+   "permissoes": [
+    "contents: read"
+   ],
+   "scripts_usados": [],
+   "npm_scripts": [],
+   "secrets": [],
+   "actions": [
+    "actions/checkout"
    ]
   },
   {

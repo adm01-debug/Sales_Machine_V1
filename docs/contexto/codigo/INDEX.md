@@ -1,7 +1,7 @@
 # Contexto do projeto para agentes de IA
 
 GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.
-Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4` (2026-12-21T17:27:46-03:00).
+Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `d9e2491e38139f70e92777f2a1fbe1531ceb5dd0` (2026-12-22T06:40:40-03:00).
 
 ## Como usar (leia antes de planejar ou executar qualquer tarefa)
 1. **Tela/rota/menu** → `rotas.json` (url/vista/menu → arquivo → hooks → tabelas → edges; `rotas_http_backend` para APIs) e `modulos.json` (módulo inteiro + dependências entre módulos).
@@ -14,7 +14,7 @@ Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR
 Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua tarefa; não carregue tudo.
 
 ## Stack
-- linguagens: TypeScript (227), SQL (46), Markdown (40), JSON (29), JavaScript (25), YAML (7), Python (6), Shell (3)
+- linguagens: TypeScript (227), SQL (46), Markdown (40), JSON (29), JavaScript (25), YAML (8), Python (6), Shell (3)
 - linguagem_principal: TypeScript
 - framework: React
 - backend_http: n/d
@@ -34,7 +34,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 ## Números
 | item | qtd |
 |---|---|
-| arquivos_total | 390 |
+| arquivos_total | 391 |
 | arquivos_codigo | 258 |
 | linhas_codigo | 52026 |
 | rotas | 40 |
@@ -49,7 +49,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 | migrations | 45 |
 | cron_jobs | 4 |
 | testes | 48 |
-| workflows | 6 |
+| workflows | 7 |
 | scripts | 18 |
 | docs_md | 40 |
 
@@ -192,7 +192,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - possiveis_segredos_no_codigo: 2 — ex.: scripts/ai-context/cenarios.mjs:102, scripts/ci/inventario-banco.unit.mjs:138
 
 ## Grafo de código (graphify)
-- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `cc890f70`
+- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `d9e2491e`
 - comunidades maiores: snapshot.py (102), gerar.mjs (81), generate.py (73), routeTree.gen.ts (68), cn (65), lib.mjs (56), dependencies (55), automation.mjs (54), package.json (51), email-preflight.ts (51), sidebar.tsx (49), scripts (47)
 - símbolos mais chamados: cn() (src/lib/utils.ts), q() (scripts/supabase_snapshot/snapshot.py), .collect() (scripts/supabase_snapshot/test_snapshot.py), excluded_sql() (scripts/supabase_snapshot/snapshot.py), fail() (scripts/automation.mjs), fail() (scripts/graphify-local.mjs), .metadata() (scripts/supabase_snapshot/test_snapshot.py), MaintenanceError (scripts/maintenance/lib.mjs), header() (scripts/regras_negocio/generate.py), uniq() (scripts/ai-context/gerar.mjs), readText() (scripts/ai-context/gerar.mjs), fail() (scripts/maintenance/lib.mjs)
 - consulta local: `graphify query "<pergunta>"`, `graphify path "<A>" "<B>"`, `graphify explain "<X>"`
@@ -220,6 +220,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - `ci.yml` — CI (pull_request, push, workflow_dispatch)
 - `contexto.yml` — Contexto para agentes de IA (horário) (push, schedule, workflow_dispatch; cron 7 3,15 * * *)
 - `dependency-review.yml` — Dependency Review (pull_request)
+- `graphify-diario.yml` — Grafo do Graphify (diario) (schedule, workflow_dispatch; cron 17 6 * * *)
 - `inventario-estado-semanal.yml` — Inventário do estado real (semanal) (schedule, workflow_dispatch; cron 23 10 * * 1)
 
 ## Scripts npm
@@ -262,6 +263,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 
 
 ## Últimos commits
+- 2026-12-22 `d9e2491` infra: regera o grafo do Graphify todo dia e entrega por PR (#51)
 - 2026-12-21 `cc890f7` chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)
 - 2026-12-12 `87c5ff5` docs: instruções dos agentes apontam para a equipe Vercel promo-brindes-2027 (#45)
 - 2026-12-12 `4585182` chore(deps-dev): bump launch-editor from 2.14.1 to 2.14.2 (#22)
@@ -276,7 +278,6 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - 2026-11-19 `42373d1` chore(security): remove .env do versionamento e adiciona ao .gitignore (#16)
 - 2026-11-19 `f1377a4` fix(automacao): recupera motor de automacao local do Sales (PR #3 foi fechada sem merge) (#15)
 - 2026-11-19 `978b0c3` Porta os scripts autônomos de contexto do Zapp Web V2 (3 produtores + índice + inventário do estado real) (#2)
-- 2026-11-19 `bdc6bab` Replica o padrão de instruções de agente do Zapp Web V2 (AGENTS.md como fonte única + docs/agentes + skills + guard) (#1
 
 ## Arquivos deste diretório
 - `docs/contexto/codigo/rotas.json`

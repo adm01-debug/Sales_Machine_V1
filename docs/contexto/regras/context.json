@@ -1,15 +1,15 @@
 {
  "meta": {
-  "sha": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
+  "sha": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-22 03:35 UTC",
-  "files_total": 403,
+  "generated_at": "2026-12-22 09:52 UTC",
+  "files_total": 404,
   "code_files": 304,
   "code_lines": 53884
  },
  "version": "1.3.2",
- "facts_hash": "17cd53a028408862",
+ "facts_hash": "858093894bf4bd4b",
  "stack": {
   "frameworks": [
    "React + Vite",
@@ -158,6 +158,14 @@
     "name": "Dependency Review",
     "triggers": [
      "pull_request"
+    ]
+   },
+   {
+    "file": ".github/workflows/graphify-diario.yml",
+    "name": "Grafo do Graphify (diario)",
+    "triggers": [
+     "schedule",
+     "workflow_dispatch"
     ]
    },
    {
@@ -6193,6 +6201,11 @@
     "kind": "GitHub Actions cron",
     "detail": "7 3,15 * * *",
     "file": ".github/workflows/contexto.yml"
+   },
+   {
+    "kind": "GitHub Actions cron",
+    "detail": "17 6 * * *",
+    "file": ".github/workflows/graphify-diario.yml"
    },
    {
     "kind": "GitHub Actions cron",
@@ -28524,10 +28537,19 @@
   }
  },
  "git": {
-  "sha": "cc890f708b1ee4bfbfbc2bd7e7c94881ce809aa4",
+  "sha": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "d9e2491",
+    "date": "2026-12-22",
+    "author": "adm01-debug",
+    "subject": "infra: regera o grafo do Graphify todo dia e entrega por PR (#51)",
+    "files": [
+     ".github/workflows/graphify-diario.yml"
+    ]
+   },
    {
     "sha": "cc890f7",
     "date": "2026-12-21",
@@ -29110,16 +29132,6 @@
      "CLAUDE.md",
      "docs/SCHEMA_REFERENCE.md"
     ]
-   },
-   {
-    "sha": "338899a",
-    "date": "2026-08-28",
-    "author": "gpt-engineer-app[bot]",
-    "subject": "Visual edit in Lovable",
-    "files": [
-     "supabase/config.toml",
-     "supabase/functions/migrate-helper/index.ts"
-    ]
    }
   ],
   "hot_files": [
@@ -29145,10 +29157,6 @@
    ],
    [
     "package.json",
-    3
-   ],
-   [
-    "supabase/config.toml",
     3
    ],
    [
@@ -29201,6 +29209,10 @@
    ],
    [
     "scripts/graphify-local.mjs",
+    2
+   ],
+   [
+    "scripts/graphify-local.unit.mjs",
     2
    ]
   ]
