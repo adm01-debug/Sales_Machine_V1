@@ -137,9 +137,7 @@ export function validateCampaign(input: CampaignForValidation): ValidationIssue[
 
     if (channel === "rcs") {
       const card = variant.rcs_payload as
-        | { title?: string; description?: string; suggestions?: unknown[] }
-        | null
-        | undefined;
+        { title?: string; description?: string; suggestions?: unknown[] } | null | undefined;
       if (!card || (!card.title?.trim() && !card.description?.trim())) {
         issues.push({
           level: "error",
