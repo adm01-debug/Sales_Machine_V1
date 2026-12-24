@@ -42,11 +42,7 @@ export const DEFAULT_SCHEDULE_POLICY: SchedulePolicy = {
 };
 
 export type ScheduleDecisionCode =
-  | "apply"
-  | "no_plan"
-  | "cooldown"
-  | "below_min_moved"
-  | "exceeds_max_share";
+  "apply" | "no_plan" | "cooldown" | "below_min_moved" | "exceeds_max_share";
 
 export interface ScheduleDecision {
   shouldApply: boolean;

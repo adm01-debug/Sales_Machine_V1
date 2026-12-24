@@ -264,8 +264,7 @@ export const Route = createFileRoute("/api/public/hooks/tick-marketing")({
                       contact_id: entity.singu_id,
                       message: messageText,
                       rcs_payload: (variant.rcs_payload ?? undefined) as
-                        | Record<string, unknown>
-                        | undefined,
+                        Record<string, unknown> | undefined,
                     });
                   } catch (rcsErr) {
                     const emsg = rcsErr instanceof Error ? rcsErr.message : String(rcsErr);

@@ -17,12 +17,7 @@ export type ComplianceSeverity = "error" | "warning" | "info";
 
 /** Nichos com listas embutidas mantidas pelo produto. */
 export type ComplianceNiche =
-  | "geral"
-  | "saude"
-  | "financeiro"
-  | "juridico"
-  | "apostas"
-  | "suplementos";
+  "geral" | "saude" | "financeiro" | "juridico" | "apostas" | "suplementos";
 
 export interface ComplianceRule {
   /** Termo ou expressão proibida/restrita (texto literal, sem regex). */
