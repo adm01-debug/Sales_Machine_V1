@@ -1,9 +1,9 @@
 {
  "meta": {
-  "sha": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
+  "sha": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-22 09:52 UTC",
+  "generated_at": "2026-12-27 19:29 UTC",
   "files_total": 404,
   "code_files": 304,
   "code_lines": 53884
@@ -28537,10 +28537,20 @@
   }
  },
  "git": {
-  "sha": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
+  "sha": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "6fe0ae0",
+    "date": "2026-12-27",
+    "author": "adm01-debug",
+    "subject": "style(manutencao): formatação do README de rotas e do styles.css (#53)",
+    "files": [
+     "src/routes/README.md",
+     "src/styles.css"
+    ]
+   },
    {
     "sha": "d9e2491",
     "date": "2026-12-22",
@@ -29122,16 +29132,6 @@
      "CLAUDE.md",
      "scripts/gerar-dump-arquitetura.py"
     ]
-   },
-   {
-    "sha": "5609fa4",
-    "date": "2026-08-29",
-    "author": "Joaquim Ataides",
-    "subject": "docs(contexto): decodifica CLAUDE.md e SCHEMA_REFERENCE.md de base64 para markdown",
-    "files": [
-     "CLAUDE.md",
-     "docs/SCHEMA_REFERENCE.md"
-    ]
    }
   ],
   "hot_files": [
@@ -29165,10 +29165,6 @@
    ],
    [
     ".contexto-compartilhado/dump-arquitetura.json",
-    3
-   ],
-   [
-    "CLAUDE.md",
     3
    ],
    [
@@ -29213,6 +29209,10 @@
    ],
    [
     "scripts/graphify-local.unit.mjs",
+    2
+   ],
+   [
+    "scripts/maintenance/lib.mjs",
     2
    ]
   ]

@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "d9e2491e38139f70e92777f2a1fbe1531ceb5dd0",
+  "commit": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
   "branch": "main",
-  "data_commit": "2026-12-22T06:40:40-03:00",
+  "data_commit": "2026-12-27T16:27:06-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "6fe0ae0",
+    "data": "2026-12-27",
+    "assunto": "style(manutencao): formatação do README de rotas e do styles.css (#53)"
+   },
    {
     "sha": "d9e2491",
     "data": "2026-12-22",
@@ -126,14 +131,9 @@
     "sha": "e1e4366",
     "data": "2026-11-11",
     "assunto": "fix(vercel): instala pelo bun.lock e atualiza o routeTree gerado"
-   },
-   {
-    "sha": "ae912a3",
-    "data": "2026-08-30",
-    "assunto": "docs(contexto): atualiza ref de commit no decisoes-recentes e regera dump pós-rebase"
    }
   ],
-  "arquivos_mudados_7d": 4,
+  "arquivos_mudados_7d": 6,
   "pastas_mais_mudadas_30d": [
    {
     "pasta": "package-lock.json",
@@ -142,10 +142,6 @@
    {
     "pasta": "AGENTS.md",
     "mudancas": 2
-   },
-   {
-    "pasta": ".github/workflows/contexto.yml",
-    "mudancas": 1
    },
    {
     "pasta": ".github/workflows/graphify-diario.yml",
@@ -169,6 +165,14 @@
    },
    {
     "pasta": "graphify-out/manifest.json",
+    "mudancas": 1
+   },
+   {
+    "pasta": "src/routes/README.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "src/styles.css",
     "mudancas": 1
    }
   ],
