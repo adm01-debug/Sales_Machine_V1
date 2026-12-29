@@ -1,15 +1,15 @@
 {
  "meta": {
-  "sha": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
+  "sha": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-27 19:29 UTC",
+  "generated_at": "2026-12-29 15:58 UTC",
   "files_total": 404,
   "code_files": 304,
   "code_lines": 53884
  },
  "version": "1.3.2",
- "facts_hash": "858093894bf4bd4b",
+ "facts_hash": "23d96e1f4659f41f",
  "stack": {
   "frameworks": [
    "React + Vite",
@@ -17,22 +17,22 @@
   ],
   "deps": {
    "@radix-ui/react-dialog": {
-    "version": "^1.1.15",
+    "version": "^1.3.6",
     "role": "Radix UI / shadcn",
     "in": "package.json"
    },
    "@supabase/supabase-js": {
-    "version": "^2.110.7",
+    "version": "^2.121.0",
     "role": "Supabase (DB/Auth/Storage/Functions)",
     "in": "package.json"
    },
    "@tanstack/react-query": {
-    "version": "^5.101.1",
+    "version": "^5.108.9",
     "role": "Cache/fetch de dados (TanStack Query)",
     "in": "package.json"
    },
    "date-fns": {
-    "version": "^4.1.0",
+    "version": "^4.4.0",
     "role": "Datas date-fns",
     "in": "package.json"
    },
@@ -42,12 +42,12 @@
     "in": "package.json"
    },
    "react": {
-    "version": "^19.2.0",
+    "version": "^19.3.1",
     "role": "Frontend React",
     "in": "package.json"
    },
    "react-hook-form": {
-    "version": "^7.71.2",
+    "version": "^7.94.0",
     "role": "Forms (react-hook-form)",
     "in": "package.json"
    },
@@ -57,7 +57,7 @@
     "in": "package.json"
    },
    "tailwindcss": {
-    "version": "^4.2.1",
+    "version": "^4.3.5",
     "role": "Tailwind CSS",
     "in": "package.json"
    },
@@ -28537,10 +28537,20 @@
   }
  },
  "git": {
-  "sha": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
+  "sha": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "b105445",
+    "date": "2026-12-29",
+    "author": "dependabot[bot]",
+    "subject": "chore(deps)(deps): bump the producao-minor-patch group with 43 updates (#56)",
+    "files": [
+     "bun.lock",
+     "package.json"
+    ]
+   },
    {
     "sha": "6fe0ae0",
     "date": "2026-12-27",
@@ -29117,31 +29127,24 @@
      "00-governanca/03-matriz-de-autonomia.md",
      "00-governanca/04-changelog-prompts.md"
     ]
-   },
-   {
-    "sha": "7372541",
-    "date": "2026-08-29",
-    "author": "Joaquim Ataides",
-    "subject": "docs(contexto): memoria operacional PromptOps — CLAUDE.md (formato 3.2, stack real, env vars reais), AGENTS.md (ponte PromptOps, bloco Lovable preservado), .contexto-compartilhado/ (dump-arquitetura.json gerado de 45 migrations + src/routes, dicionario-dados, decisoes-recentes, pendencias-conhecidas), scripts/gerar-dump-arquitetura.py",
-    "files": [
-     ".contexto-compartilhado/decisoes-recentes.md",
-     ".contexto-compartilhado/dicionario-dados.md",
-     ".contexto-compartilhado/dump-arquitetura.json",
-     ".contexto-compartilhado/pendencias-conhecidas.md",
-     "AGENTS.md",
-     "CLAUDE.md",
-     "scripts/gerar-dump-arquitetura.py"
-    ]
    }
   ],
   "hot_files": [
+   [
+    "package.json",
+    4
+   ],
    [
     ".gitignore",
     4
    ],
    [
+    "bun.lock",
+    3
+   ],
+   [
     "AGENTS.md",
-    4
+    3
    ],
    [
     "package-lock.json",
@@ -29156,27 +29159,11 @@
     3
    ],
    [
-    "package.json",
-    3
-   ],
-   [
-    ".contexto-compartilhado/dicionario-dados.md",
-    3
-   ],
-   [
-    ".contexto-compartilhado/dump-arquitetura.json",
-    3
-   ],
-   [
     "src/lib/orchestrator.functions.ts",
     3
    ],
    [
     "docs/agentes/deploy-lovable.md",
-    2
-   ],
-   [
-    "bun.lock",
     2
    ],
    [
@@ -29213,6 +29200,14 @@
    ],
    [
     "scripts/maintenance/lib.mjs",
+    2
+   ],
+   [
+    "scripts/maintenance/maintenance.unit.mjs",
+    2
+   ],
+   [
+    "scripts/maintenance/run.mjs",
     2
    ]
   ]

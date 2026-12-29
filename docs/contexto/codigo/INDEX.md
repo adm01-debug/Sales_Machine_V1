@@ -1,7 +1,7 @@
 # Contexto do projeto para agentes de IA
 
 GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.
-Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `6fe0ae0a8cd62429d9962cadad4fbbf7c3953076` (2026-12-27T16:27:06-03:00).
+Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `b105445bb2a97fe63e5da3629f027a97443e4d1d` (2026-12-29T12:55:01-03:00).
 
 ## Como usar (leia antes de planejar ou executar qualquer tarefa)
 1. **Tela/rota/menu** → `rotas.json` (url/vista/menu → arquivo → hooks → tabelas → edges; `rotas_http_backend` para APIs) e `modulos.json` (módulo inteiro + dependências entre módulos).
@@ -192,20 +192,20 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - possiveis_segredos_no_codigo: 2 — ex.: scripts/ai-context/cenarios.mjs:102, scripts/ci/inventario-banco.unit.mjs:138
 
 ## Grafo de código (graphify)
-- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `6fe0ae0a`
+- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `b105445b`
 - comunidades maiores: snapshot.py (102), gerar.mjs (81), generate.py (73), routeTree.gen.ts (68), cn (65), lib.mjs (56), dependencies (55), automation.mjs (54), package.json (51), email-preflight.ts (51), sidebar.tsx (49), scripts (47)
 - símbolos mais chamados: cn() (src/lib/utils.ts), q() (scripts/supabase_snapshot/snapshot.py), .collect() (scripts/supabase_snapshot/test_snapshot.py), excluded_sql() (scripts/supabase_snapshot/snapshot.py), fail() (scripts/automation.mjs), fail() (scripts/graphify-local.mjs), .metadata() (scripts/supabase_snapshot/test_snapshot.py), MaintenanceError (scripts/maintenance/lib.mjs), header() (scripts/regras_negocio/generate.py), uniq() (scripts/ai-context/gerar.mjs), readText() (scripts/ai-context/gerar.mjs), fail() (scripts/maintenance/lib.mjs)
 - consulta local: `graphify query "<pergunta>"`, `graphify path "<A>" "<B>"`, `graphify explain "<X>"`
 
 ## Hotspots (arquivos mais alterados, 90 dias)
+- package.json (4)
 - AGENTS.md (3)
+- bun.lock (3)
 - package-lock.json (3)
-- package.json (3)
 - src/lib/orchestrator.functions.ts (3)
 - src/routes/_authenticated/deliverability.tsx (3)
 - src/routes/_authenticated/ops.tsx (3)
 - .github/workflows/contexto.yml (2)
-- bun.lock (2)
 - docs/agentes/deploy-lovable.md (2)
 - scripts/automation.mjs (2)
 - scripts/automation.unit.mjs (2)
@@ -263,6 +263,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 
 
 ## Últimos commits
+- 2026-12-29 `b105445` chore(deps)(deps): bump the producao-minor-patch group with 43 updates (#56)
 - 2026-12-27 `6fe0ae0` style(manutencao): formatação do README de rotas e do styles.css (#53)
 - 2026-12-22 `d9e2491` infra: regera o grafo do Graphify todo dia e entrega por PR (#51)
 - 2026-12-21 `cc890f7` chore: versiona o grafo do Graphify no GitHub (padrão do ecossistema) (#50)
@@ -277,7 +278,6 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - 2026-11-19 `dd28f3e` fix(ci): corrige 6 erros de tipo que quebravam o typecheck do main (#19)
 - 2026-11-19 `40909e5` fix(automacao): formata motor recuperado conforme prettier do repo (#18)
 - 2026-11-19 `42373d1` chore(security): remove .env do versionamento e adiciona ao .gitignore (#16)
-- 2026-11-19 `f1377a4` fix(automacao): recupera motor de automacao local do Sales (PR #3 foi fechada sem merge) (#15)
 
 ## Arquivos deste diretório
 - `docs/contexto/codigo/rotas.json`

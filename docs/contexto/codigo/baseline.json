@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "6fe0ae0a8cd62429d9962cadad4fbbf7c3953076",
+  "commit": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
   "branch": "main",
-  "data_commit": "2026-12-27T16:27:06-03:00",
+  "data_commit": "2026-12-29T12:55:01-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "b105445",
+    "data": "2026-12-29",
+    "assunto": "chore(deps)(deps): bump the producao-minor-patch group with 43 updates (#56)"
+   },
    {
     "sha": "6fe0ae0",
     "data": "2026-12-27",
@@ -126,14 +131,9 @@
     "sha": "d0d574c",
     "data": "2026-11-11",
     "assunto": "fix(seguranca): atualiza TanStack Start para corrigir CVE-2026-102989"
-   },
-   {
-    "sha": "e1e4366",
-    "data": "2026-11-11",
-    "assunto": "fix(vercel): instala pelo bun.lock e atualiza o routeTree gerado"
    }
   ],
-  "arquivos_mudados_7d": 6,
+  "arquivos_mudados_7d": 4,
   "pastas_mais_mudadas_30d": [
    {
     "pasta": "package-lock.json",
@@ -144,15 +144,15 @@
     "mudancas": 2
    },
    {
+    "pasta": "bun.lock",
+    "mudancas": 2
+   },
+   {
     "pasta": ".github/workflows/graphify-diario.yml",
     "mudancas": 1
    },
    {
     "pasta": ".gitignore",
-    "mudancas": 1
-   },
-   {
-    "pasta": "bun.lock",
     "mudancas": 1
    },
    {
@@ -168,6 +168,10 @@
     "mudancas": 1
    },
    {
+    "pasta": "package.json",
+    "mudancas": 1
+   },
+   {
     "pasta": "src/routes/README.md",
     "mudancas": 1
    },
@@ -178,15 +182,19 @@
   ],
   "arquivos_mais_mudados_90d": [
    {
+    "arquivo": "package.json",
+    "mudancas": 4
+   },
+   {
     "arquivo": "AGENTS.md",
     "mudancas": 3
    },
    {
-    "arquivo": "package-lock.json",
+    "arquivo": "bun.lock",
     "mudancas": 3
    },
    {
-    "arquivo": "package.json",
+    "arquivo": "package-lock.json",
     "mudancas": 3
    },
    {
@@ -203,10 +211,6 @@
    },
    {
     "arquivo": ".github/workflows/contexto.yml",
-    "mudancas": 2
-   },
-   {
-    "arquivo": "bun.lock",
     "mudancas": 2
    },
    {
@@ -285,7 +289,7 @@
    },
    {
     "autor": "dependabot[bot]",
-    "commits": 2
+    "commits": 3
    }
   ]
  },
