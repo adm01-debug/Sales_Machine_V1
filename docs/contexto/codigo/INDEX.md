@@ -1,7 +1,7 @@
 # Contexto do projeto para agentes de IA
 
 GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.
-Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `b105445bb2a97fe63e5da3629f027a97443e4d1d` (2026-12-29T12:55:01-03:00).
+Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR dela) a cada push em `main` e a cada hora pelo workflow `contexto.yml`; índice único das três fontes em `docs/contexto/00-INDEX.md`. Gere local com `node scripts/ai-context/gerar.mjs`. Commit-base: `f76f8f906eedae13e50baea1d43f87d831533460` (2026-12-31T02:35:33-03:00).
 
 ## Como usar (leia antes de planejar ou executar qualquer tarefa)
 1. **Tela/rota/menu** → `rotas.json` (url/vista/menu → arquivo → hooks → tabelas → edges; `rotas_http_backend` para APIs) e `modulos.json` (módulo inteiro + dependências entre módulos).
@@ -14,7 +14,7 @@ Publicado em `docs/contexto/codigo/` na branch `contexto` (gerada, nunca abra PR
 Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua tarefa; não carregue tudo.
 
 ## Stack
-- linguagens: TypeScript (227), SQL (46), Markdown (40), JSON (29), JavaScript (25), YAML (8), Python (6), Shell (3)
+- linguagens: TypeScript (227), Markdown (56), SQL (46), JSON (29), JavaScript (25), YAML (8), Python (6), Shell (3)
 - linguagem_principal: TypeScript
 - framework: React
 - backend_http: n/d
@@ -34,7 +34,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 ## Números
 | item | qtd |
 |---|---|
-| arquivos_total | 391 |
+| arquivos_total | 408 |
 | arquivos_codigo | 258 |
 | linhas_codigo | 52026 |
 | rotas | 40 |
@@ -51,7 +51,7 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 | testes | 48 |
 | workflows | 7 |
 | scripts | 18 |
-| docs_md | 40 |
+| docs_md | 56 |
 
 ## Onde ficam as coisas
 - telas: src/routes (40)
@@ -192,8 +192,8 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - possiveis_segredos_no_codigo: 2 — ex.: scripts/ai-context/cenarios.mjs:102, scripts/ci/inventario-banco.unit.mjs:138
 
 ## Grafo de código (graphify)
-- 3078 nós · 6713 arestas · 198 comunidades · grafo do commit `b105445b`
-- comunidades maiores: snapshot.py (102), gerar.mjs (81), generate.py (73), routeTree.gen.ts (68), cn (65), lib.mjs (56), dependencies (55), automation.mjs (54), package.json (51), email-preflight.ts (51), sidebar.tsx (49), scripts (47)
+- 3287 nós · 6926 arestas · 203 comunidades · grafo do commit `f76f8f90`
+- comunidades maiores: generate.py (103), snapshot.py (102), test_snapshot.py (92), routeTree.gen.ts (89), gerar.mjs (81), automation.mjs (69), journey-engine.ts (66), cn (65), @tanstack/react-start (56), dependencies (55), lib.mjs (54), lead-forms.ts (52)
 - símbolos mais chamados: cn() (src/lib/utils.ts), q() (scripts/supabase_snapshot/snapshot.py), .collect() (scripts/supabase_snapshot/test_snapshot.py), excluded_sql() (scripts/supabase_snapshot/snapshot.py), fail() (scripts/automation.mjs), fail() (scripts/graphify-local.mjs), .metadata() (scripts/supabase_snapshot/test_snapshot.py), MaintenanceError (scripts/maintenance/lib.mjs), header() (scripts/regras_negocio/generate.py), uniq() (scripts/ai-context/gerar.mjs), readText() (scripts/ai-context/gerar.mjs), fail() (scripts/maintenance/lib.mjs)
 - consulta local: `graphify query "<pergunta>"`, `graphify path "<A>" "<B>"`, `graphify explain "<X>"`
 
@@ -259,10 +259,11 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - `docs/SCHEMA_REFERENCE.md` — SALES MACHINE — Schema Reference (350 linhas)
 - `docs/benchmark-sales-machine.md` — Benchmark SALES MACHINE vs. OSS de referência (132 linhas)
 - `docs/qa-report-2026-07-22.md` — QA Exhaustive Audit — 2026-07-22 (97 linhas)
-- subpastas de docs/: docs/agentes (6), docs/contexto (2)
+- subpastas de docs/: docs/plano-execucao-2026-12-25 (16), docs/agentes (6), docs/contexto (2)
 
 
 ## Últimos commits
+- 2026-12-31 `f76f8f9` chore(docs): plano de execução do Sales Machine (143 etapas, 25 decisões do dono) (#58)
 - 2026-12-29 `b105445` chore(deps)(deps): bump the producao-minor-patch group with 43 updates (#56)
 - 2026-12-27 `6fe0ae0` style(manutencao): formatação do README de rotas e do styles.css (#53)
 - 2026-12-22 `d9e2491` infra: regera o grafo do Graphify todo dia e entrega por PR (#51)
@@ -277,7 +278,6 @@ Os JSONs são grandes: filtre com `grep`/`jq` pelo caminho/arquivo/tabela da sua
 - 2026-11-19 `c87ee58` fix: corrige rota do wizard, tipos de error e dual-package do zod nos testes (#24)
 - 2026-11-19 `dd28f3e` fix(ci): corrige 6 erros de tipo que quebravam o typecheck do main (#19)
 - 2026-11-19 `40909e5` fix(automacao): formata motor recuperado conforme prettier do repo (#18)
-- 2026-11-19 `42373d1` chore(security): remove .env do versionamento e adiciona ao .gitignore (#16)
 
 ## Arquivos deste diretório
 - `docs/contexto/codigo/rotas.json`

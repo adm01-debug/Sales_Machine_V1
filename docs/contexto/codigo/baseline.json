@@ -2,11 +2,16 @@
  "aviso": "GERADO AUTOMATICAMENTE por scripts/ai-context/gerar.mjs — não editar à mão; será sobrescrito.",
  "format_version": 2,
  "git": {
-  "commit": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
+  "commit": "f76f8f906eedae13e50baea1d43f87d831533460",
   "branch": "main",
-  "data_commit": "2026-12-29T12:55:01-03:00",
+  "data_commit": "2026-12-31T02:35:33-03:00",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "ultimos_commits": [
+   {
+    "sha": "f76f8f9",
+    "data": "2026-12-31",
+    "assunto": "chore(docs): plano de execução do Sales Machine (143 etapas, 25 decisões do dono) (#58)"
+   },
    {
     "sha": "b105445",
     "data": "2026-12-29",
@@ -126,25 +131,16 @@
     "sha": "9ece056",
     "data": "2026-11-12",
     "assunto": "Merge pull request #4 from adm01-debug/claude/fix-vercel-lockfile-261111"
-   },
-   {
-    "sha": "d0d574c",
-    "data": "2026-11-11",
-    "assunto": "fix(seguranca): atualiza TanStack Start para corrigir CVE-2026-102989"
    }
   ],
-  "arquivos_mudados_7d": 4,
+  "arquivos_mudados_7d": 21,
   "pastas_mais_mudadas_30d": [
    {
+    "pasta": "docs/plano-execucao-2026-12-25/etapas",
+    "mudancas": 13
+   },
+   {
     "pasta": "package-lock.json",
-    "mudancas": 3
-   },
-   {
-    "pasta": "AGENTS.md",
-    "mudancas": 2
-   },
-   {
-    "pasta": "bun.lock",
     "mudancas": 2
    },
    {
@@ -156,7 +152,31 @@
     "mudancas": 1
    },
    {
+    "pasta": "AGENTS.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "bun.lock",
+    "mudancas": 1
+   },
+   {
     "pasta": "docs/agentes/deploy-lovable.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "docs/plano-execucao-2026-12-25/DIAGRAMAS.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "docs/plano-execucao-2026-12-25/MATRIZ_RASTREABILIDADE.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "docs/plano-execucao-2026-12-25/PLANO_200_ETAPAS.md",
+    "mudancas": 1
+   },
+   {
+    "pasta": "docs/plano-execucao-2026-12-25/plano_200_etapas.csv",
     "mudancas": 1
    },
    {
@@ -173,10 +193,6 @@
    },
    {
     "pasta": "src/routes/README.md",
-    "mudancas": 1
-   },
-   {
-    "pasta": "src/styles.css",
     "mudancas": 1
    }
   ],
@@ -285,7 +301,7 @@
   "autores_30d": [
    {
     "autor": "adm01-debug",
-    "commits": 7
+    "commits": 5
    },
    {
     "autor": "dependabot[bot]",
@@ -294,7 +310,7 @@
   ]
  },
  "contagens": {
-  "arquivos_total": 391,
+  "arquivos_total": 408,
   "arquivos_codigo": 258,
   "linhas_codigo": 52026,
   "rotas": 40,
@@ -311,7 +327,7 @@
   "testes": 48,
   "workflows": 7,
   "scripts": 18,
-  "docs_md": 40
+  "docs_md": 56
  },
  "por_pasta": {
   ".claude/hooks": {

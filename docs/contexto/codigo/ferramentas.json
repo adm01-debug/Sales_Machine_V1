@@ -4,8 +4,8 @@
  "stack": {
   "linguagens": [
    "TypeScript (227)",
+   "Markdown (56)",
    "SQL (46)",
-   "Markdown (40)",
    "JSON (29)",
    "JavaScript (25)",
    "YAML (8)",
@@ -359,6 +359,10 @@
   }
  ],
  "docs_em_subpastas": [
+  {
+   "pasta": "docs/plano-execucao-2026-12-25",
+   "arquivos_md": 16
+  },
   {
    "pasta": "docs/agentes",
    "arquivos_md": 6

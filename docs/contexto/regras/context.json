@@ -1,10 +1,10 @@
 {
  "meta": {
-  "sha": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
+  "sha": "f76f8f906eedae13e50baea1d43f87d831533460",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
-  "generated_at": "2026-12-29 15:58 UTC",
-  "files_total": 404,
+  "generated_at": "2026-12-31 15:24 UTC",
+  "files_total": 421,
   "code_files": 304,
   "code_lines": 53884
  },
@@ -28537,10 +28537,35 @@
   }
  },
  "git": {
-  "sha": "b105445bb2a97fe63e5da3629f027a97443e4d1d",
+  "sha": "f76f8f906eedae13e50baea1d43f87d831533460",
   "branch": "main",
   "remote": "https://github.com/adm01-debug/Sales_Machine_V1",
   "commits": [
+   {
+    "sha": "f76f8f9",
+    "date": "2026-12-31",
+    "author": "adm01-debug",
+    "subject": "chore(docs): plano de execução do Sales Machine (143 etapas, 25 decisões do dono) (#58)",
+    "files": [
+     "docs/plano-execucao-2026-12-25/DIAGRAMAS.md",
+     "docs/plano-execucao-2026-12-25/MATRIZ_RASTREABILIDADE.md",
+     "docs/plano-execucao-2026-12-25/PLANO_200_ETAPAS.md",
+     "docs/plano-execucao-2026-12-25/etapas/00-preparacao.md",
+     "docs/plano-execucao-2026-12-25/etapas/01-onda-1-a.md",
+     "docs/plano-execucao-2026-12-25/etapas/01-onda-1-b.md",
+     "docs/plano-execucao-2026-12-25/etapas/02-onda-2.md",
+     "docs/plano-execucao-2026-12-25/etapas/03-onda-3-a.md",
+     "docs/plano-execucao-2026-12-25/etapas/03-onda-3-b.md",
+     "docs/plano-execucao-2026-12-25/etapas/04-onda-4.md",
+     "docs/plano-execucao-2026-12-25/etapas/05-onda-5-a.md",
+     "docs/plano-execucao-2026-12-25/etapas/05-onda-5-b.md",
+     "docs/plano-execucao-2026-12-25/etapas/06-onda-6.md",
+     "docs/plano-execucao-2026-12-25/etapas/07-onda-7.md",
+     "docs/plano-execucao-2026-12-25/etapas/08-onda-8.md",
+     "docs/plano-execucao-2026-12-25/etapas/09-fechamento.md",
+     "docs/plano-execucao-2026-12-25/plano_200_etapas.csv"
+    ]
+   },
    {
     "sha": "b105445",
     "date": "2026-12-29",
@@ -29114,18 +29139,6 @@
      "02-arquitetura-engenharia/06-observabilidade.md",
      "02-arquitetura-engenharia/adr/ADR-0001-tanstack-start-unica-fonte-de-endpoints.md",
      "02-arquitetura-engenharia/adr/ADR-template.md"
-    ]
-   },
-   {
-    "sha": "59425bf",
-    "date": "2026-08-29",
-    "author": "Joaquim Ataides",
-    "subject": "docs(governanca): 00-governanca/ — 12 leis do agente, definition of done (adaptado a baseline vermelha), matriz de autonomia (migration prod sempre pergunta; bypass de consent nunca), changelog de prompts v1.0",
-    "files": [
-     "00-governanca/01-leis-do-agente.md",
-     "00-governanca/02-definition-of-done.md",
-     "00-governanca/03-matriz-de-autonomia.md",
-     "00-governanca/04-changelog-prompts.md"
     ]
    }
   ],
