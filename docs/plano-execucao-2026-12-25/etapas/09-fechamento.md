@@ -41,7 +41,7 @@
 - **Arquivos/objetos esperados:** os 6 arquivos de `docs/agentes/`
 - **Checklist de conclusão:**
   - [ ] `rg -n "único workflow|40 tabelas|versionado no git" docs/agentes` → 0 ocorrências
-  - [ ] Cada `NÃO VERIFICADO` restante tem motivo e data de 2027 ou a etapa que resolve
+  - [ ] Cada `NÃO VERIFICADO` restante tem motivo, data da nova verificação ou a etapa que resolve
   - [ ] PR mergeada na main
 - **Evidência a anexar no fechamento:** link da PR, saída do `rg`.
 - **Rollback:** reverter a PR.
