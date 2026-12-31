@@ -170,7 +170,7 @@ _(vazio — preenchido durante a execução; cada linha: data, etapa em que apar
 | 1 | Número de etapas e justificativa no cabeçalho | 143, numeradas E001–E143 sem salto; justificativa no cabeçalho |
 | 2 | Todo item em aberto tem etapa ou decisão | 112 com etapa + 11 só decisão = 123 |
 | 3 | Toda etapa tem ao menos um ID de rastreio | 140 com IDs; E141–E143 cobrem a matriz inteira por definição |
-| 4 | Nenhum campo do formato vazio | 143 etapas com os 14 campos |
+| 4 | Nenhum campo do formato vazio | 143 etapas com as 13 linhas do formato (16 campos) |
 | 5 | Nenhuma etapa depende de etapa posterior; sem ciclo | 0 ocorrências |
 | 6 | Etapas paralelas não dependem uma da outra nem tocam o mesmo arquivo | 0 ocorrências |
 | 7 | Toda etapa R3 tem aprovação humana e rollback | 42 de 42 |
