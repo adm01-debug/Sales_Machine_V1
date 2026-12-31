@@ -60,7 +60,7 @@
 - **Contexto mínimo:** `AGENTS.md` e `docs/agentes/*.md` (escritos em 08–09/11) dizem que o repositório é privado, que só existe um workflow, que lint e testes estão vermelhos e que `.env` está versionado. Em 31/12: o repositório é público; há 7 workflows e a CI da main (`ci.yml`: lint, tipos, testes, build) está verde em `b105445`; `.env` saiu do Git na PR #16.
 - **Escopo — fazer:**
   1. Reconfirmar cada uma das 5 afirmações contra o estado do dia (API do GitHub, `.github/workflows/`, `git ls-files .env`).
-  2. Acrescentar ao `PLANO_200_ETAPAS.md`, logo abaixo das regras globais, o quadro "Regras da documentação que já não valem" com data e evidência.
+  2. Atualizar no `PLANO_200_ETAPAS.md`, logo abaixo das regras globais, o quadro "Regras da documentação que já não valem" com data e evidência.
 - **Escopo — NÃO fazer:** não editar `AGENTS.md` nem `docs/agentes/` aqui (isso é E134 e E135).
 - **Arquivos/objetos esperados:** `docs/plano-execucao-2026-12-25/PLANO_200_ETAPAS.md`
 - **Checklist de conclusão:**
@@ -77,7 +77,7 @@
 - **Objetivo de negócio:** destravar todas as verificações marcadas "não verificado" — hoje ninguém consegue dizer o que está de fato rodando em produção.
 - **Tipo:** acesso/credencial · **Risco:** R3 · **Esforço:** P · **Aprovação humana:** sim
 - **Decisão pendente:** D01
-- **Contexto mínimo:** a pendência registra que o conector de banco disponível apontava para outro banco. Sem leitura do banco oficial, 30 etapas deste plano não conseguem provar o resultado.
+- **Contexto mínimo:** a pendência registra que o conector de banco disponível apontava para outro banco. Sem leitura do banco oficial, 103 das 143 etapas deste plano ficam esperando, direta ou indiretamente, por esta.
 - **Escopo — fazer:**
   1. Com a resposta de D01, o dono liga um conector de leitura para o projeto oficial (mesmo padrão dos outros sistemas da casa).
   2. Conferir o ref do projeto e a existência de `campaign_targets` (tabela que só existe aqui).
